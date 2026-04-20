@@ -1,0 +1,325 @@
+Folder PATH listing for volume DATA
+Volume serial number is AC85-C4D7
+D:\2026\HEALTHSTACK-SYSTEM-MAIN (3) (1)\HEALTHSTACK-SYSTEM-MAIN\HEALTHSTACK-SYSTEM-MAIN\STATIC\HEALTHSTACK-SYSTEM\IMAGES
++---admin
+|   |   favicon.png
+|   |   img-01.jpg
+|   |   jawwad2.jpg
+|   |   logo-small.png
+|   |   logo-white.png
+|   |   logo.png
+|   |   user-default.png
+|   |   
+|   +---doctors
+|   |       doctor-thumb-01.jpg
+|   |       doctor-thumb-02.jpg
+|   |       doctor-thumb-03.jpg
+|   |       doctor-thumb-04.jpg
+|   |       doctor-thumb-05.jpg
+|   |       doctor-thumb-06.jpg
+|   |       doctor-thumb-07.jpg
+|   |       doctor-thumb-08.jpg
+|   |       doctor-thumb-09.jpg
+|   |       doctor-thumb-10.jpg
+|   |       
+|   +---patients
+|   |       patient1.jpg
+|   |       patient10.jpg
+|   |       patient11.jpg
+|   |       patient12.jpg
+|   |       patient13.jpg
+|   |       patient14.jpg
+|   |       patient15.jpg
+|   |       patient2.jpg
+|   |       patient3.jpg
+|   |       patient4.jpg
+|   |       patient5.jpg
+|   |       patient6.jpg
+|   |       patient7.jpg
+|   |       patient8.jpg
+|   |       patient9.jpg
+|   |       
+|   +---profiles
+|   |       avatar-01.jpg
+|   |       avatar-02.jpg
+|   |       avatar-03.jpg
+|   |       avatar-04.jpg
+|   |       
+|   \---specialities
+|           specialities-01.png
+|           specialities-02.png
+|           specialities-03.png
+|           specialities-04.png
+|           specialities-05.png
+|           
++---Certificate
+|       Dr.Ayesha_Certificate.png
+|       Dr.Fahad_Certificate.png
+|       Dr.Jawwad_Certificate.png
+|       Dr.Moumy_Certificate.png
+|       Dr.Nafisa_Certificate.png
+|       Dr.Pranto_Certificate.png
+|       Dr.Pranto_Certificate_2.png
+|       
++---departments
+|       ann.jpg
+|       can.jpg
+|       can_YXPO7FN.jpg
+|       car.png
+|       cardiologist.png
+|       cardiologist_9K0DiK9.png
+|       cardiologist_CvhaG2W.png
+|       cardiologist_lD3n6zS.png
+|       cardiologist_lWPZtIi.png
+|       cardiologist_r5gtbHv.png
+|       cardiologist_rbv7w69.png
+|       cardiologist_SGOrgvO.png
+|       car_aAEQ8lK.png
+|       car_br3eAwn.png
+|       car_jrUzoBS.png
+|       default.png
+|       den.jpg
+|       dentist.png
+|       ent.jpg
+|       neuro.jpg
+|       neurology.png
+|       neurology_CjEtvlJ.png
+|       neurology_rgCFmr8.png
+|       orthopedic.png
+|       orthopedic_v2JojD4.png
+|       specialities-01.png
+|       specialities-01_xw9sTim.png
+|       specialities-02.png
+|       specialities-02_CfR8Hvj.png
+|       specialities-02_MmnEX8b.png
+|       specialities-03.png
+|       specialities-04.png
+|       specialities-05.png
+|       urology.png
+|       urology_6Xds6AN.png
+|       urology_9aYFmVb.png
+|       urology_E7aza0W.png
+|       urology_I2OLlSH.png
+|       urology_QwdRLpQ.png
+|       urology_yznAne2.png
+|       urology_ZS4EEmK.png
+|       
++---doctors
+|       147749772_469407777396046_974630926015288090_n.jpg
+|       603465_488733571153747_332968119_n.jpg
+|       83207224_1030195257351244_6702749846450733056_n.jpg
+|       Aysha.png
+|       doctor-01.jpg
+|       Jawwad.png
+|       jawwad2.jpg
+|       moumy.png
+|       Pranto.png
+|       rafi.jpg
+|       Tarin.png
+|       user-default.png
+|       
++---doctors_certificate
+|       default.png
+|       Dr.Jawwad_Certificate.png
+|       Dr.Jawwad_Certificate_9vx9hpS.png
+|       Dr.Jawwad_Certificate_sjyYSPb.png
+|       Dr.Pranto_Certificate_2.png
+|       
++---hospitals
+|       1519800123757.jpg
+|       Anwer_Khan_Modern_Hospital_Location_Address_Phone_Number.JPG
+|       default.png
+|       labaid.jpg
+|       Screenshot_2022-09-15_at_1.09.40_PM.png
+|       Screenshot_2022-09-15_at_1.09.40_PM_boXfKps.png
+|       square-hospital.jpg
+|       united_hospital.jpg
+|       
++---medicines
+|       Alatrol-Tablet.jpg
+|       Alatrol-Tablet_Tmp1WFC.jpg
+|       Alatrol-Tablet_zb8mVnI.jpg
+|       Alcet 5mg Tab-400x400.jpg
+|       Alcet_5mg_Tab-400x400.jpg
+|       Alcet_5mg_Tab-400x400_jChl0bd.jpg
+|       bg_1.jpg
+|       Cosec-Capsule-20-mg.jpg
+|       Cosec-Capsule-20-mg_Pfdc7oQ.jpg
+|       default.png
+|       medicen-121-scaled.jpg
+|       medicen-121-scaled_1pLDm85.jpg
+|       medicen-121-scaled_cPXsVSx.jpg
+|       medicen-121-scaled_Wzl5hvs.jpg
+|       Seclo-20mg-1.jpg
+|       Seclo-20mg-1_Rg3yOrg.jpg
+|       Seclo-20mg-1_sj212wl.jpg
+|       
++---Normal
+|   |   favicon.png
+|   |   footer-logo.png
+|   |   footer_logo.png
+|   |   FullLogo.jpg
+|   |   FullLogo_Transparent_NoBuffer (1).png
+|   |   FullLogo_Transparent_NoBuffer.png
+|   |   Grayscale_Transparent_NoBuffer.png
+|   |   gyno1.jpg
+|   |   gyno2.jpg
+|   |   gyno3.jpg
+|   |   gyno4.jpg
+|   |   icon-01.png
+|   |   icon-02.png
+|   |   icon-03.png
+|   |   img-01.jpg
+|   |   img-02.jpg
+|   |   img-03.jpg
+|   |   img-04.jpg
+|   |   location.png
+|   |   login-banner.png
+|   |   logo.jpg
+|   |   obgyn.png
+|   |   p1.png
+|   |   p2.png
+|   |   pppp.jpg
+|   |   search-bg - Copy.png
+|   |   search-bg.png
+|   |   search.png
+|   |   video-call.jpg
+|   |   
+|   +---doctors
+|   |       doctor-01.jpg
+|   |       doctor-02.jpg
+|   |       doctor-03.jpg
+|   |       doctor-04.jpg
+|   |       doctor-05.jpg
+|   |       doctor-06.jpg
+|   |       doctor-07.jpg
+|   |       doctor-08.jpg
+|   |       doctor-09.jpg
+|   |       doctor-10.jpg
+|   |       doctor-11.jpg
+|   |       doctor-12.jpg
+|   |       doctor-thumb-01.jpg
+|   |       doctor-thumb-02.jpg
+|   |       doctor-thumb-03.jpg
+|   |       doctor-thumb-04.jpg
+|   |       doctor-thumb-05.jpg
+|   |       doctor-thumb-06.jpg
+|   |       doctor-thumb-07.jpg
+|   |       doctor-thumb-08.jpg
+|   |       doctor-thumb-09.jpg
+|   |       doctor-thumb-10.jpg
+|   |       user-default.png
+|   |       
+|   +---features
+|   |       feature-01.jpg
+|   |       feature-02.jpg
+|   |       feature-03.jpg
+|   |       feature-04.jpg
+|   |       feature-05.jpg
+|   |       feature-06.jpg
+|   |       feature.png
+|   |       
+|   +---hospitals
+|   |       default.jpg
+|   |       
+|   +---LOGO
+|   |       1.png
+|   |       2.png
+|   |       3.png
+|   |       
+|   +---patients
+|   |       patient.jpg
+|   |       patient1.jpg
+|   |       patient10.jpg
+|   |       patient11.jpg
+|   |       patient2.jpg
+|   |       patient3.jpg
+|   |       patient4.jpg
+|   |       patient5.jpg
+|   |       patient6.jpg
+|   |       patient7.jpg
+|   |       patient8.jpg
+|   |       patient9.jpg
+|   |       user-default.png
+|   |       
+|   \---specialities
+|           specialities-01.png
+|           specialities-02.png
+|           specialities-03.png
+|           specialities-04.png
+|           specialities-05.png
+|           
++---patients
+|       171778269_3915840095166271_4210963585814394425_n.jpg
+|       171778269_3915840095166271_4210963585814394425_n_ixeg0Kf.jpg
+|       171778269_3915840095166271_4210963585814394425_n_oU9jRCe.jpg
+|       171778269_3915840095166271_4210963585814394425_n_Yi6ubBg.jpg
+|       255272209_1762562800596616_3280839515157496517_n.jpg
+|       306295531_1055753685104966_4100305603060923644_n.jpg
+|       99055630_10223079159273804_6855771740136538112_n.jpg
+|       faiyaz.jpg
+|       mimo.jpg
+|       nowshin.jpg
+|       Prisma_diagram_-_Page_2.png
+|       user-default.png
+|       
++---pharmacist
+|       user-default.png
+|       
++---pharmacy
+|       about.jpg
+|       bg_1.jpg
+|       bg_2.jpg
+|       bg_3.jpg
+|       bg_4.jpg
+|       dessert-1.jpg
+|       dessert-2.jpg
+|       dessert-3.jpg
+|       dessert-4.jpg
+|       dessert-5.jpg
+|       dessert-6.jpg
+|       dish-1.jpg
+|       dish-2.jpg
+|       dish-3.jpg
+|       dish-4.jpg
+|       dish-5.jpg
+|       dish-6.jpg
+|       dish-7.jpg
+|       dish-8.jpg
+|       drink-1.jpg
+|       drink-2.jpg
+|       drink-3.jpg
+|       drink-4.jpg
+|       drink-5.jpg
+|       drink-6.jpg
+|       drink-7.jpg
+|       drink-8.jpg
+|       gallery-1.jpg
+|       gallery-2.jpg
+|       gallery-3.jpg
+|       gallery-4.jpg
+|       image_1.jpg
+|       image_2.jpg
+|       image_3.jpg
+|       image_4.jpg
+|       image_5.jpg
+|       image_6.jpg
+|       menu-1.jpg
+|       menu-2.jpg
+|       menu-3.jpg
+|       menu-4.jpg
+|       person_1.html
+|       person_2.jpg
+|       person_3.jpg
+|       person_4.jpg
+|       
++---qrcode
+|       qrcode.jpeg
+|       
+\---technician
+        942432_654972314529871_1579315196_n.jpg
+        jill2.png
+        Roronoa_Zoro.jpg
+        Roronoa_Zoro_bYH5yVi.jpg
+        user-default.png
+        

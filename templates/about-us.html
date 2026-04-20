@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+    <title>HealthStack</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="{% static 'HealthStack-System/css/Normal/bootstrap.min.css' %}">
+    
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="{% static 'HealthStack-System/plugins/fontawesome-free/css/all.min.css' %}">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'HealthStack-System/css/Normal/style.css' %}">
+    
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+    
+        <header class="header">
+            {% include 'navbar_home.html' %}
+        </header>
+
+        <div class="content">
+            <div class="container-fluid">
+                <h2>About Us</h2>
+                <p>
+                    Healthstack is an internet platform that supports numerous hospitals.
+                </p>
+            </div>
+        </div>
+
+        {% include 'footer.html' %}
+        
+    </div>
+  
+    <!-- jQuery -->
+    <script src="{% static 'HealthStack-System/js/jquery.min.js' %}"></script>
+    
+    <!-- Popper -->
+    <script src="{% static 'HealthStack-System/js/popper.min.js' %}"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="{% static 'HealthStack-System/js/bootstrap.min.js' %}"></script>
+
+</body>
+</html>

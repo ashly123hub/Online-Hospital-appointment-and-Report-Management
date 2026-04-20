@@ -1,0 +1,85 @@
+{% extends 'call_app/base.html' %}
+
+{% block title %}Patient Dashboard - HMS{% endblock %}
+
+{% block content %}
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+    <h2>My Health Dashboard</h2>
+    <a href="{% url 'video_call' %}" class="btn btn-secondary" style="display: flex; align-items: center; gap: 8px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        Join Telehealth Call
+    </a>
+</div>
+
+<div style="display: grid; grid-template-columns: 1fr 2fr; gap: 2rem;">
+    <!-- Status Card -->
+    <div class="glass-card">
+        <h3>Current Status</h3>
+        
+        <div style="margin-top: 1.5rem; text-align: center; padding: 2rem 0;">
+            {% if patient.status == 'Admitted' %}
+                <div style="width: 80px; height: 80px; background: rgba(59, 130, 246, 0.2); color: #3b82f6; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <h4 style="color: #3b82f6; font-size: 1.5rem; margin: 0;">ADMITTED</h4>
+            {% elif patient.status == 'Discharged' %}
+                <div style="width: 80px; height: 80px; background: rgba(16, 185, 129, 0.2); color: #10b981; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <h4 style="color: #10b981; font-size: 1.5rem; margin: 0;">DISCHARGED</h4>
+            {% elif patient.status == 'EIC' %}
+                <div style="width: 80px; height: 80px; background: rgba(239, 68, 68, 0.2); color: #ef4444; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <h4 style="color: #ef4444; font-size: 1.5rem; margin: 0;">EMERGENCY (EIC)</h4>
+            {% endif %}
+            <p style="color: #6b7280; margin-top: 1rem;">Updated recently</p>
+        </div>
+    </div>
+
+    <!-- Bills Card -->
+    <div class="glass-card">
+        <h3>My Medical Bills</h3>
+        <div style="margin-top: 1.5rem;">
+            {% if payments %}
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid #e5e7eb;">
+                            <th style="padding: 1rem 0; color: #4b5563;">Description</th>
+                            <th style="padding: 1rem 0; color: #4b5563;">Date</th>
+                            <th style="padding: 1rem 0; color: #4b5563;">Amount</th>
+                            <th style="padding: 1rem 0; color: #4b5563;">Status</th>
+                            <th style="padding: 1rem 0; color: #4b5563;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for payment in payments %}
+                        <tr style="border-bottom: 1px solid #e5e7eb;">
+                            <td style="padding: 1rem 0; font-weight: 600;">{{ payment.description }}</td>
+                            <td style="padding: 1rem 0; color: #6b7280;">{{ payment.created_at|date:"M d, Y" }}</td>
+                            <td style="padding: 1rem 0; font-weight: 600;">${{ payment.amount }}</td>
+                            <td style="padding: 1rem 0;">
+                                {% if payment.is_paid %}
+                                    <span style="background: #d1fae5; color: #065f46; padding: 4px 8px; border-radius: 12px; font-size: 0.85rem; font-weight: 600;">Paid</span>
+                                {% else %}
+                                    <span style="background: #fee2e2; color: #991b1b; padding: 4px 8px; border-radius: 12px; font-size: 0.85rem; font-weight: 600;">Pending</span>
+                                {% endif %}
+                            </td>
+                            <td style="padding: 1rem 0;">
+                                {% if not payment.is_paid %}
+                                    <a href="{% url 'payment_page' payment.id %}" class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.9rem;">Pay Now</a>
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            {% else %}
+                <div style="text-align: center; padding: 2rem; color: #6b7280;">
+                    <p>You have no medical bills at this time.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

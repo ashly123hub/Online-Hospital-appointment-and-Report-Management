@@ -1,0 +1,48 @@
+{% extends 'call_app/base.html' %}
+
+{% block title %}Checkout - HMS{% endblock %}
+
+{% block content %}
+<div style="max-width: 500px; margin: 2rem auto;">
+    <div class="glass-card">
+        <h2 style="margin-top: 0; margin-bottom: 2rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem;">Secure Payment</h2>
+        
+        <div style="background: #f8fafc; padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+            <p style="margin: 0 0 0.5rem; color: #6b7280; font-size: 0.9rem;">Invoice Description</p>
+            <h4 style="margin: 0 0 1rem; color: #1f2937;">{{ payment.description }}</h4>
+            
+            <p style="margin: 0 0 0.5rem; color: #6b7280; font-size: 0.9rem;">Total Amount Due</p>
+            <h2 style="margin: 0; color: var(--primary); font-size: 2.5rem;">${{ payment.amount }}</h2>
+        </div>
+
+        <form method="POST">
+            {% csrf_token %}
+            <div class="form-group">
+                <label class="form-label">Name on Card</label>
+                <input type="text" class="form-control" value="{{ payment.patient.user.get_full_name }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Card Number</label>
+                <input type="text" class="form-control" placeholder="**** **** **** ****" required>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                    <label class="form-label">Expiry Date</label>
+                    <input type="text" class="form-control" placeholder="MM/YY" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">CVV</label>
+                    <input type="text" class="form-control" placeholder="***" required>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+                <a href="{% url 'patient_dashboard' %}" class="btn btn-outline" style="flex: 1; text-align: center;">Cancel</a>
+                <button type="submit" class="btn btn-primary" style="flex: 2;">Pay Now</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

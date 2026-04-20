@@ -1,0 +1,79 @@
+{% extends 'call_app/base.html' %}
+
+{% block title %}Admin Dashboard - HMS{% endblock %}
+
+{% block content %}
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+    <h2>Staff Dashboard (Doctor View)</h2>
+    <a href="{% url 'video_call' %}" class="btn btn-secondary" style="display: flex; align-items: center; gap: 8px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        Open Telehealth Room
+    </a>
+</div>
+
+<div class="glass-card">
+    <h3 style="margin-top: 0;">Patient Roster</h3>
+    
+    <div style="overflow-x: auto; margin-top: 1.5rem;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; background: white; border-radius: 8px; overflow: hidden;">
+            <thead style="background: #f3f4f6;">
+                <tr>
+                    <th style="padding: 1rem; color: #4b5563;">Patient Name</th>
+                    <th style="padding: 1rem; color: #4b5563;">Contact</th>
+                    <th style="padding: 1rem; color: #4b5563;">Current Status</th>
+                    <th style="padding: 1rem; color: #4b5563;">Update Status</th>
+                    <th style="padding: 1rem; color: #4b5563;">Bills</th>
+                    <th style="padding: 1rem; color: #4b5563;">Add Bill</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for patient in patients %}
+                <tr style="border-bottom: 1px solid #e5e7eb;">
+                    <td style="padding: 1rem; font-weight: 600;">{{ patient.user.get_full_name|default:patient.user.username }}</td>
+                    <td style="padding: 1rem; color: #6b7280;">{{ patient.phone }}</td>
+                    <td style="padding: 1rem;">
+                        <span style="
+                            padding: 4px 8px; border-radius: 12px; font-size: 0.85rem; font-weight: 600;
+                            {% if patient.status == 'Admitted' %}background: #dbeafe; color: #1e40af;
+                            {% elif patient.status == 'Discharged' %}background: #d1fae5; color: #065f46;
+                            {% elif patient.status == 'EIC' %}background: #fee2e2; color: #991b1b;{% endif %}
+                        ">
+                            {{ patient.status }}
+                        </span>
+                    </td>
+                    <td style="padding: 1rem;">
+                        <form method="POST" style="display: flex; gap: 0.5rem;">
+                            {% csrf_token %}
+                            <input type="hidden" name="action" value="update_status">
+                            <input type="hidden" name="patient_id" value="{{ patient.id }}">
+                            <select name="status" class="form-control" style="padding: 0.3rem; width: auto;" onchange="this.form.submit()">
+                                <option value="Admitted" {% if patient.status == 'Admitted' %}selected{% endif %}>Admitted</option>
+                                <option value="Discharged" {% if patient.status == 'Discharged' %}selected{% endif %}>Discharged</option>
+                                <option value="EIC" {% if patient.status == 'EIC' %}selected{% endif %}>EIC</option>
+                            </select>
+                        </form>
+                    </td>
+                    <td style="padding: 1rem;">
+                        <span style="font-size: 0.9rem; color: #6b7280;">
+                            {{ patient.payments.count }} total
+                        </span>
+                    </td>
+                    <td style="padding: 1rem;">
+                        <form method="POST" style="display: flex; gap: 0.5rem; flex-wrap: wrap; max-width: 250px;">
+                            {% csrf_token %}
+                            <input type="hidden" name="action" value="create_bill">
+                            <input type="hidden" name="patient_id" value="{{ patient.id }}">
+                            <input type="text" name="description" placeholder="Description" class="form-control" style="padding: 0.3rem; font-size: 0.85rem;" required>
+                            <div style="display: flex; gap: 0.5rem; width: 100%;">
+                                <input type="number" name="amount" placeholder="Amount ($)" step="0.01" class="form-control" style="padding: 0.3rem; font-size: 0.85rem; width: 50%;" required>
+                                <button type="submit" class="btn btn-primary" style="padding: 0.3rem; font-size: 0.85rem; width: 50%;">Add</button>
+                            </div>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
